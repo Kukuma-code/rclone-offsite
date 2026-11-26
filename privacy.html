@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>rclone-offsite - Privacy policy</title>
+  </head>
+  <body>
+    <h1>Privacy policy</h1>
+    <p>
+      Applies to the OAuth client "rclone-offsite". Last updated: 2026-11-26.
+    </p>
+
+    <h2>What data is accessed</h2>
+    <p>
+      The client requests only the Google Drive scope <code>drive.file</code>.
+      With it, rclone can create files in the user's Google Drive and read,
+      update or delete only those files it created. It cannot see other files in
+      the Drive, and it requests no profile, email, contacts or other Google
+      data.
+    </p>
+
+    <h2>How data is used</h2>
+    <p>
+      The only use is backup: the user's own files are encrypted on the user's
+      computer (rclone crypt) and uploaded to the user's own Google Drive, and
+      later listed or downloaded to verify or restore them.
+    </p>
+
+    <h2>Storage and sharing</h2>
+    <p>
+      There is no server operated for this client. The OAuth token is stored
+      only in the rclone configuration file on the user's computer. No data
+      obtained through Google APIs is transferred, sold or shared with any third
+      party, and none is used for advertising or to train AI models.
+    </p>
+
+    <h2>Limited Use</h2>
+    <p>
+      Use of information received from Google APIs adheres to the
+      <a
+        href="https://developers.google.com/terms/api-services-user-data-policy"
+        >Google API Services User Data Policy</a
+      >, including the Limited Use requirements.
+    </p>
+
+    <h2>Revoking access</h2>
+    <p>
+      Access can be revoked at any time at
+      <a href="https://myaccount.google.com/permissions"
+        >myaccount.google.com/permissions</a
+      >.
+    </p>
+
+    <h2>Contact</h2>
+    <p>Open an issue in the repository that hosts this page.</p>
+
+    <p><a href="index.html">Home</a></p>
+  </body>
+</html>

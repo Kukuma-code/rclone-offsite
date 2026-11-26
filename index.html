@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>rclone-offsite</title>
+  </head>
+  <body>
+    <h1>rclone-offsite</h1>
+    <p>
+      rclone-offsite is a personal OAuth client for
+      <a href="https://rclone.org/">rclone</a>. It is used by a single person to
+      copy their own files, encrypted on their own computer with rclone crypt,
+      to their own Google Drive as an off-site backup.
+    </p>
+    <ul>
+      <li>
+        Scope requested:
+        <code>https://www.googleapis.com/auth/drive.file</code> only. rclone can
+        see and change only the files it created; it cannot read any other file
+        in the Drive.
+      </li>
+      <li>
+        File contents and names are encrypted before upload. The encryption keys
+        never leave the owner's computer.
+      </li>
+      <li>
+        The app is not offered to anyone else. There is no server; all
+        processing happens on the owner's computer.
+      </li>
+    </ul>
+    <p><a href="privacy.html">Privacy policy</a></p>
+  </body>
+</html>
